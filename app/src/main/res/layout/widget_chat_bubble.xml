@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bubble_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#00000000">
+    <ImageView android:id="@+id/bubble_img"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/cat_wave"
+        android:scaleType="fitCenter" android:background="#00000000"
+        android:contentDescription="Message Catherine"/>
+</FrameLayout>

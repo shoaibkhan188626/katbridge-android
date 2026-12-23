@@ -1,0 +1,7 @@
+*.keystore
+debug.keystore
+build/
+toolchain/
+*.apk
+local.properties
+.env

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:orientation="vertical" android:gravity="center_vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="20dp" android:background="@drawable/widget_bg">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Catherine" android:textColor="@color/foreground"
+        android:textSize="24sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/fallback_status"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="KatBridge" android:textColor="@color/primary" android:textSize="15sp"/>
+</LinearLayout>

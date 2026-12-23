@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="4dp" android:background="#00000000">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/cat_wave" android:scaleType="centerCrop"
+        android:background="@drawable/widget_bubble_ring"
+        android:contentDescription="Message Catherine"/>
+    <TextView android:layout_width="22dp" android:layout_height="22dp"
+        android:layout_gravity="bottom|right" android:gravity="center"
+        android:background="@drawable/widget_bubble_ring"
+        android:text="✎" android:textColor="#C5B6FF" android:textSize="12sp"/>
+</FrameLayout>

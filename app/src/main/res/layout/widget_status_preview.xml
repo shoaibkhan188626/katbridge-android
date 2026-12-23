@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="18dp" android:background="@drawable/widget_bg">
+    <FrameLayout android:layout_width="76dp" android:layout_height="76dp">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+            android:src="@drawable/cat_wave" android:scaleType="centerCrop"
+            android:background="@drawable/widget_bubble_ring"
+            android:contentDescription="Catherine"/>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:layout_marginLeft="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="KATBRIDGE" android:textColor="#C5B6FF" android:textSize="11sp"
+            android:letterSpacing="0.18" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Catherine" android:textColor="@color/foreground"
+            android:textSize="26sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:paddingLeft="10dp" android:paddingRight="10dp"
+            android:paddingTop="3dp" android:paddingBottom="3dp"
+            android:background="@drawable/widget_pill_on"
+            android:text="● Connected" android:textColor="#4ADE80" android:textSize="13sp"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:gravity="center">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="85%" android:textColor="@color/foreground"
+            android:textSize="24sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="BATTERY" android:textColor="@color/muted_foreground" android:textSize="10sp"
+            android:letterSpacing="0.14"/>
+    </LinearLayout>
+</LinearLayout>

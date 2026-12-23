@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KatBridge</string>
+    <string name="accessibility_desc">Lets KatBridge control the phone for Catherine — tap, swipe, text and reading the screen, over the Tailscale network only.</string>
+    <string name="notification_listener_label">KatBridge notifications</string>
+    <string name="widget_status_desc">Catherine status — bridge, battery, storage</string>
+    <string name="widget_actions_desc">Catherine quick actions — light, DND, speak, ring</string>
+    <string name="widget_chat_desc">Message Catherine — floating chat bubble</string>
+    <string name="widget_search_desc">Search apps, files, notes and actions</string>
+</resources>

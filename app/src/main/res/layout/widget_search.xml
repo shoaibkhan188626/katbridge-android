@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/search_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="8dp" android:background="#00000000">
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:paddingLeft="18dp" android:paddingRight="18dp"
+        android:background="@drawable/widget_search_pill">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_widget_search" android:contentDescription="Search"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:text="Search apps, files, notes…" android:textColor="#A3A3A3" android:textSize="16sp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/search_image"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="fitXY" android:background="#00000000"
+        android:contentDescription="KatBridge Search"/>
+</FrameLayout>
